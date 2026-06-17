@@ -1,0 +1,34 @@
+*Micro-tarea:* [descripción en una línea]
+*Pilar 1 — Herramienta:* ¿Cuál eliges?, Claude Code
+ ¿Por qué esta y no otra?, Por que es la mas completa hasta ahora
+*Pilar 2 — Contexto:* ¿Qué información estás aportando? (lenguaje, framework, restricciones, ejemplos…), mise, Node.js 20.19.0 o superior, `npm install -g @fission-ai/openspec@latest`.
+ ¿Hay algo del contexto que has decidido omitir conscientemente? No, agrego todo lo necesario en mi CLAUDE.md
+*Pilar 3 — Prompt:* ¿Cómo lo estructuras? (estilo, formato de salida, ejemplos…)
+ Pega aquí el prompt final que vas a lanzar.
+Quiero instalar y configurar OpenSpec globalmente usando `npm install -g @fission-ai/openspec@latest`, gestionando la versión de Node con mise.
+
+01 · OUTCOME EXPLÍCITO (qué entregas)
+Al terminar, en este orden:
+- mise configurado y verificado (`mise --version`), gestionando Node.js 20.19.0 o superior.
+- OpenSpec instalado de forma global con `npm install -g @fission-ai/openspec@latest`.
+- OpenSpec inicializado en el directorio del proyecto con `openspec init` (este paso pide elegir la herramienta de IA: Claude Code, Cursor, Copilot, etc.).
+- Por último, un archivo `mise.toml` en la raíz que fije la versión de Node usada, para dejar el entorno reproducible.
+
+02 · CRITERIOS DE ÉXITO MEDIBLES
+1. La instalación sigue el método oficial (npm global, sin dependencias extra ni MCP, sin API keys).
+2. mise gestiona una versión de Node 20.19.0 o superior.
+3. `openspec --version` devuelve una versión válida sin errores.
+4. `openspec init` deja la estructura inicial creada en el proyecto y la herramienta de IA seleccionada queda configurada.
+5. `openspec validate --all` se ejecuta sin errores estructurales.
+6. Existe un archivo `mise.toml` en la raíz que fija la versión de Node.
+
+03 · RESTRICCIONES (qué NO hacer)
+- Si mise no está disponible, detente y avísame antes de continuar; no instales nada.
+- Si no se puede garantizar Node 20.19.0 o superior vía mise, detente y avísame antes de instalar OpenSpec.
+- Si el comando global ya está instalado, no reinstales: solo actualiza con `openspec update` y dímelo.
+- No modifiques ni borres archivos del proyecto que no estén relacionados con la configuración de mise u OpenSpec.
+
+04 · PERMISO PARA PREGUNTAR (ante ambigüedad)
+Si tienes alguna duda con la configuración (versión de Node, cómo declararla en mise, gestor de paquetes a usar, o qué herramienta de IA seleccionar), pregunta antes de instalar.
+*Resultado:* ¿Funcionó a la primera o tuviste que iterar? A la primera
+ Una mejora que harías si volvieras a hacerlo. Ninguno

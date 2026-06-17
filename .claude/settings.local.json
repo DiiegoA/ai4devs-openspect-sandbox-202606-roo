@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mise --version)",
+      "Bash(npm --version)",
+      "Bash(openspec update *)",
+      "Bash(npm install *)",
+      "Bash(openspec *)",
+      "Bash(mise list *)"
+    ]
+  }
+}
